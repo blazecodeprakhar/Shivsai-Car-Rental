@@ -41,7 +41,7 @@ export const LOCAL_PACKAGES = ['1 Day', '2 Days', '3 Days', '4 Days', '5 Days', 
 export const ROAD_PACKAGES = ['1 Day', '2 Days', '3 Days', '4 Days', '5 Days', '6 Days', '7 Days', '8 Days']
 
 export const CITIES_LIST = [
-  'Akurdi', 'Aundh', 'Balewadi', 'Baner', 'Bavdhan', 'Bhosari', 'Bibwewadi', 'Camp', 'Chakan',
+  'Akurdi', 'Ambegaon Bk', 'Aundh', 'Balewadi', 'Baner', 'Bavdhan', 'Bhosari', 'Bibwewadi', 'Camp', 'Chakan',
   'Chandan Nagar', 'Chinchwad', 'Deccan Gymkhana', 'Dhanori', 'Dighi', 'Hadapsar', 'Hinjewadi Phase 1',
   'Hinjewadi Phase 2', 'Hinjewadi Phase 3', 'Kalyani Nagar', 'Karve Nagar', 'Kasba Peth', 'Katraj',
   'Khadki', 'Kharadi', 'Kondhwa', 'Koregaon Park', 'Kothrud', 'Magarpatta City', 'Manjri', 'Marketyard',
@@ -120,7 +120,8 @@ export const STEPS = [
 
 /* ─────────────── Pune Locations ─────────────── */
 export const CITIES = [
-  { name: 'Vadgaon Budruk', area: 'Sinhgad Rd / Hub', cars: 18, gradient: 'from-amber-500 via-orange-600 to-red-600' },
+  { name: 'Ambegaon Bk', area: 'Sinhgad Rd / Hub', cars: 18, gradient: 'from-amber-500 via-orange-600 to-red-600' },
+  { name: 'Vadgaon Budruk', area: 'Sinhgad Road', cars: 16, gradient: 'from-amber-600 via-orange-600 to-rose-600' },
   { name: 'Hinjewadi', area: 'IT Park / West Pune', cars: 18, gradient: 'from-blue-600 via-indigo-600 to-violet-700' },
   { name: 'Baner', area: 'West Pune', cars: 15, gradient: 'from-emerald-500 via-teal-600 to-cyan-700' },
   { name: 'Wakad', area: 'PCMC / West Pune', cars: 16, gradient: 'from-orange-500 via-rose-500 to-fuchsia-600' },

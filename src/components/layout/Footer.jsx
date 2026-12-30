@@ -52,9 +52,10 @@ export default function Footer() {
             {
               icon: MapPin,
               label: 'Visit us',
-              value: 'Shop No 1, Sinhgad Campus',
-              sub: 'Vadgaon Budruk, Pune 411041',
-              fullAddress: site.address,
+              value: site.addressShort,
+              sub: site.addressSub,
+              wrapSub: true,
+              fullAddress: `${site.name}, ${site.address}`,
               href: site.mapLink,
             },
             {
@@ -85,7 +86,7 @@ export default function Footer() {
               <span className="min-w-0 flex-1">
                 <span className="block text-xs font-medium text-white/50">{c.label}</span>
                 <span className="mt-0.5 block text-sm font-semibold leading-snug text-white truncate" title={c.value}>{c.value}</span>
-                <span className="mt-0.5 block text-xs leading-snug text-white/60 truncate" title={c.sub}>{c.sub}</span>
+                <span className={`mt-0.5 block text-xs leading-snug text-white/60 ${c.wrapSub ? '' : 'truncate'}`} title={c.sub}>{c.sub}</span>
               </span>
             </motion.a>
           ))}

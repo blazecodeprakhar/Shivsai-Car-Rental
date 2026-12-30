@@ -63,7 +63,7 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               className="group flex min-w-0 items-center gap-1.5 text-white/85 transition-colors hover:text-brand-300"
-              title="Open location on Google Maps"
+              title={`${site.address} — Open location on Google Maps`}
             >
               <MapPin className="h-3.5 w-3.5 shrink-0 text-brand-400 transition-transform group-hover:scale-110" />
               <span className="font-bold text-brand-300">Location:</span>
@@ -226,7 +226,14 @@ export default function Navbar() {
               <div className="relative mt-auto space-y-3 pt-8 text-sm text-white/60">
                 <a href={`tel:${site.phoneRaw}`} className="flex items-center gap-3"><Phone className="h-4 w-4 text-brand-400" /> {site.phone}</a>
                 <a href={`mailto:${site.email}`} className="flex items-center gap-3"><Mail className="h-4 w-4 text-brand-400" /> {site.email}</a>
-                <p className="flex items-start gap-3"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" /> {site.address}</p>
+                <a
+                  href={site.mapLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-start gap-3 transition-colors hover:text-brand-300"
+                >
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" /> {site.address}
+                </a>
                 <button
                   type="button"
                   onClick={() => {

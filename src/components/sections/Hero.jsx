@@ -26,11 +26,17 @@ export default function Hero() {
               transition={{ duration: 0.5, ease: EASE }}
               className="flex flex-wrap items-center justify-center gap-2 lg:justify-start"
             >
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.06] px-3.5 py-1.5 text-xs font-medium text-white/90 shadow-xs backdrop-blur-md">
+              <a
+                href={site.mapLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={site.address}
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.06] px-3.5 py-1.5 text-xs font-medium text-white/90 shadow-xs backdrop-blur-md transition-colors hover:border-brand-400/40 hover:text-brand-200"
+              >
                 <MapPin className="h-3.5 w-3.5 text-brand-400 shrink-0" />
                 <span className="text-brand-300 font-semibold">Location:</span>
-                <span>Vadgaon Budruk, Pune</span>
-              </div>
+                <span>{site.shortLocation}</span>
+              </a>
               <div className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-400 shadow-xs backdrop-blur-md">
                 <span className="relative flex h-2 w-2 shrink-0">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />

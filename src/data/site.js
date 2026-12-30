@@ -16,8 +16,14 @@ export const site = {
   whatsapp: '919371412111',
   email: 'hello@shivsaicarrental.com',
   supportEmail: 'support@shivsaicarrental.com',
-  address: 'Shop No 1, Sinhgad Institute Rd, Campus, Vadgaon Budruk, Pune, Maharashtra 411041',
-  mapLink: 'https://maps.google.com/?q=Shop+No+1+Sinhgad+Institute+Rd+Campus+Vadgaon+Budruk+Pune+Maharashtra+411041',
+  address:
+    'Shop No 24, First Floor, Nirman Ajinkyatara Society, Ambegaon Bk, Near Dattamandir, Sinhgad College Campus, Sinhgad Road, Pune',
+  addressShort: 'Shop No 24, First Floor',
+  addressSub:
+    'Nirman Ajinkyatara Society, Ambegaon Bk, Near Dattamandir, Sinhgad College Campus, Sinhgad Road, Pune',
+  shortLocation: 'Ambegaon Bk, Sinhgad Road, Pune',
+  mapLink:
+    'https://maps.google.com/?q=Shivsai+Car+Rental+Shop+No+24+First+Floor+Nirman+Ajinkyatara+Society+Ambegaon+Bk+Near+Dattamandir+Sinhgad+College+Campus+Sinhgad+Road+Pune',
   hours: 'Open 24 × 7 | all days',
 
   socials: {
